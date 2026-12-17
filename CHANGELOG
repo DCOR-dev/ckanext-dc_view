@@ -1,5 +1,11 @@
 1.0.5
  - tests: use Redis 7 in CI (CKAN 2.12 requires Redis >= 6)
+ - setup: use implicit namespace packages (PEP 420) for `ckanext` instead
+   of the deprecated `namespace_packages` (remove `setup.py` and
+   `ckanext/__init__.py`)
+ - setup: specify the license as SPDX expression (license tables in
+   `pyproject.toml` are deprecated)
+ - setup: remove patterns that do not match any files from `MANIFEST.in`
 1.0.4
  - fix: display start of measurement as float instead of in scientific
    notation (#7)
