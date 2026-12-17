@@ -6,6 +6,8 @@
  - setup: specify the license as SPDX expression (license tables in
    `pyproject.toml` are deprecated)
  - setup: remove patterns that do not match any files from `MANIFEST.in`
+ - tests: set `consider_namespace_packages` for pytest, so the tests are
+   imported as part of the `ckanext` namespace package
 1.0.4
  - fix: display start of measurement as float instead of in scientific
    notation (#7)
