@@ -2,7 +2,7 @@
 # Defined by PEP 518:
 requires = [
     # for version management
-    "setuptools>=46", "setuptools_scm[toml]>=6.2"
+    "setuptools>=77", "setuptools_scm[toml]>=6.2"
 ]
 build-backend = "setuptools.build_meta"
 
@@ -25,7 +25,7 @@ classifiers = [
     'Topic :: Scientific/Engineering :: Visualization',
     'Intended Audience :: Science/Research',
 ]
-license = {text = "GNU Affero General Public License v3 or later (AGPLv3+)"}
+license = "AGPL-3.0-or-later"
 dependencies = [
     "ckan>=2.10.4, <3",
     "dclab>=0.60.9",
@@ -50,4 +50,4 @@ version_scheme = "post-release"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["ckanext.dc_view"]
+include = ["ckanext.dc_view*"]
