@@ -51,3 +51,9 @@ version_scheme = "post-release"
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["ckanext.dc_view*"]
+
+[tool.pytest.ini_options]
+# `ckanext` is an implicit namespace package (PEP 420). Without this,
+# pytest imports the tests as `dc_view.tests` instead of
+# `ckanext.dc_view.tests`.
+consider_namespace_packages = true
